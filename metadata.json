@@ -1,0 +1,6 @@
+{
+  "name": "AlpineEldSolutions",
+  "description": "Drive • Track • Grow. Premium ELD compliance, real-time GPS tracking, and fleet management technology for modern trucking operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
